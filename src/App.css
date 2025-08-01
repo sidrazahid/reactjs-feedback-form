@@ -1,0 +1,20 @@
+/* Task 8: “Feedback System (with Like/Dislike)”
+Goal: Build a feedback system with voting features.
+:white_check_mark: Features:
+Add feedback (user, message)
+Display list of feedbacks
+Allow each feedback to be liked/disliked
+Delete feedback
+:white_check_mark: Components:
+FeedbackForm – controlled form
+FeedbackList – shows all feedbacks
+FeedbackItem – each card with Like/Dislike/Delete buttons
+App – main controller for state and functions
+:white_check_mark: Concepts:
+Passing vote & delete functions as props
+Using useState to store feedback + likes/dislikes
+Updating feedback item state by ID
+Conditional rendering of icons or colors
+:art: Styling Suggestions:
+Feedback card with .feedback, .liked, .disliked
+Use inline style to highlight liked items (e.g., border or background) */
